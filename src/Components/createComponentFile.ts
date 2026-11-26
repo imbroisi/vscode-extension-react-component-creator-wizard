@@ -34,9 +34,8 @@ export const createComponentFile = async (
     component,
     name,
   });  
-  const fileExtension = optionsSelected.language === 'TypeScript' ? 'tsx' : 'jsx';
-  const filePath = `${uri.fsPath}/${name}/${name}.${fileExtension}`;
 
+  const filePath = `${uri.fsPath}/${name}/${name}.tsx`;
   await writeContentToFile(filePath, fileContent);
   
   return filePath;

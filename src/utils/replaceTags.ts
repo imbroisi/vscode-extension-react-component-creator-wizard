@@ -60,7 +60,8 @@ export const replaceTags = (funcProps: ReplaceTags) => {
   const functionType = isArrowFunction ? modelArrowFuctionDefinition : modelFunction;
   const functionTypeExport = isArrowFunction ? modelArrowFuctionExport : '';
   const interfaceTs = isTypescript ? modelInterface : '';  
-  const props = isTypescript ? `props: ${name}Props` : '';
+  // const props = isTypescript ? `props: ${name}Props` : '';
+  const props = '';
 
   return component
     .replace(/{{FUNCTION_TYPE}}/g, functionType) // must be the first

@@ -2,9 +2,9 @@
   "name": "vscode-extension-react-component-structure",
   "displayName": "React Create Component Wizard",
   "description": "Create folder and files structure for a new React component",
-  "version": "1.0.8",
+  "version": "1.1.0",
   "engines": {
-    "node": ">=18.0.0 <21.0.0",
+    "node": ">=24.0.0 <26.0.0",
     "vscode": "^1.91.0"
   },
   "author": {
@@ -76,7 +76,7 @@
     "@typescript-eslint/eslint-plugin": "^7.18.0",
     "@typescript-eslint/parser": "^7.18.0",
     "@vscode/test-cli": "^0.0.9",
-    "@vscode/test-electron": "^2.4.0",
+    "@vscode/test-electron": "^3.1.0",
     "eslint": "^8.57.0",
     "eslint-plugin-import": "^2.29.1",
     "husky": "^9.1.4",

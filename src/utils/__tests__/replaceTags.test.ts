@@ -13,7 +13,7 @@ describe('replaceTags', () => {
       name: 'World'
     };
 
-    const expectedOutput = 'Hello const World = (props: WorldProps) => {';
+    const expectedOutput = 'Hello const World = () => {';
     const result = replaceTags(funcProps);
 
     expect(result).toBe(expectedOutput);
@@ -31,7 +31,7 @@ describe('replaceTags', () => {
       name: 'World'
     };
 
-    const expectedOutput = 'Hello const World = (props: WorldProps) => {';
+    const expectedOutput = 'Hello const World = () => {';
     const result = replaceTags(funcProps);
 
     expect(result).toBe(expectedOutput);
@@ -67,7 +67,7 @@ describe('replaceTags', () => {
       name: 'World'
     };
 
-    const expectedOutput = 'Hello const World = (props: WorldProps) => {';
+    const expectedOutput = 'Hello const World = () => {';
     const result = replaceTags(funcProps);
 
     expect(result).toBe(expectedOutput);
@@ -85,7 +85,7 @@ describe('replaceTags', () => {
       name: 'World'
     };
 
-    const expectedOutput = 'Hello export default function World(props: WorldProps) {';
+    const expectedOutput = 'Hello export default function World() {';
     const result = replaceTags(funcProps);
 
     expect(result).toBe(expectedOutput);

@@ -16,7 +16,6 @@ export const createTestsFile = async (uri: vscode.Uri, name: string, optionsSele
     component: modelTest, 
   });
 
-  const fileExtension = optionsSelected.language === 'TypeScript' ? 'tsx' : 'jsx';
-  const filePath = `${uri.fsPath}/${name}/${testDirectoryPath}${name}.test.${fileExtension}`;
+  const filePath = `${uri.fsPath}/${name}/${testDirectoryPath}${name}.test.tsx`;
   await writeContentToFile(filePath, fileContent);
 };

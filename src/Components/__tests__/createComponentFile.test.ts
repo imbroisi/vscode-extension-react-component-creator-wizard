@@ -21,11 +21,7 @@ describe('createComponentFile', () => {
     const expectedFileContent =
     `import { Container } from './MyComponent.styles';\n` +
     '\n' +
-    'export interface MyComponentProps {\n' +
-    '\n' +
-    '}\n' +
-    '\n' +
-    'export default function MyComponent(props: MyComponentProps) {\n' +
+    'export default function MyComponent() {\n' +
     '  return (\n' +
     '    <Container>\n' +
     '      <h1>Hello</h1>\n' +
@@ -57,7 +53,7 @@ describe('createComponentFile', () => {
       '  );\n' +
       '}\n';
 
-    const expectedFilePath = '/path/to/file/MyComponent/MyComponent.jsx';
+    const expectedFilePath = '/path/to/file/MyComponent/MyComponent.tsx';
     const result = await createComponentFile(uri, name, optionsSelected);
 
     expect(result).toBe(expectedFilePath);
@@ -71,11 +67,7 @@ describe('createComponentFile', () => {
       testing: 'ouside',
     };
     const expectedFileContent =
-      'export interface MyComponentProps {\n' +
-      '\n' +
-      '}\n' +
-      '\n' +
-      'export default function MyComponent(props: MyComponentProps) {\n' +
+      'export default function MyComponent() {\n' +
       '  return (\n' +
       '    <div className=\"flex items-center justify-center\">\n' +
       '      <h1>Hello</h1>\n' +
@@ -110,7 +102,7 @@ describe('createComponentFile', () => {
       '\n' +
       'export default MyComponent;\n';
 
-    const expectedFilePath = '/path/to/file/MyComponent/MyComponent.jsx';
+    const expectedFilePath = '/path/to/file/MyComponent/MyComponent.tsx';
     const result = await createComponentFile(uri, name, optionsSelected);
 
     expect(result).toBe(expectedFilePath);
@@ -126,11 +118,7 @@ describe('createComponentFile', () => {
     const expectedFileContent =
       'import \'./MyComponent.sass\';\n' +
       '\n' +
-      'export interface MyComponentProps {\n' +
-      '\n' +
-      '}\n' +
-      '\n' +
-      'export default function MyComponent(props: MyComponentProps) {\n' +
+      'export default function MyComponent() {\n' +
       '  return (\n' +
       '    <div>\n' +
       '      <h1>Hello</h1>\n' +
@@ -163,7 +151,7 @@ describe('createComponentFile', () => {
       '  )\n' +
       '}\n';
 
-    const expectedFilePath = '/path/to/file/MyComponent/MyComponent.jsx';
+    const expectedFilePath = '/path/to/file/MyComponent/MyComponent.tsx';
     const result = await createComponentFile(uri, name, optionsSelected);
 
     expect(result).toBe(expectedFilePath);

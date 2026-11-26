@@ -2,14 +2,6 @@ export const ASK_ON_COMPONENT_CREATION = 'Ask on component creation';
 
 export const appData = [
     {
-        id: 'language',
-        question: 'Choose a language',
-        options: [
-            'TypeScript',
-            'JavaScript',
-        ],
-    },
-    {
         id: 'style',
         question: 'Choose a component style',
         options: [

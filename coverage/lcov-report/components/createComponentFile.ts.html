@@ -161,13 +161,12 @@ export const createComponentFile = async (
     component,
     name,
   });  
-  const fileExtension = optionsSelected.language === 'TypeScript' ? 'tsx' : 'jsx';
-  const filePath = `${uri.fsPath}/${name}/${name}.${fileExtension}`;
+  const filePath = `${uri.fsPath}/${name}/${name}.tsx`;
 &nbsp;
   await writeContentToFile(filePath, fileContent);
   
   return filePath;
-};
+};  
 &nbsp;</pre></td></tr></table></pre>
 
                 <div class='push'></div><!-- for sticky footer -->

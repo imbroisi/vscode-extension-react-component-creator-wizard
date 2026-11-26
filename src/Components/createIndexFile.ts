@@ -10,8 +10,7 @@ export const createIndexFile = async (uri: vscode.Uri, name: string, optionsSele
     component: modelIndexFile,
     name,
   });
-  const fileExtension = optionsSelected.language === 'TypeScript' ? 'tsx' : 'jsx';
-  const filePath = `${uri.fsPath}/${name}/index.${fileExtension}`;
+  const filePath = `${uri.fsPath}/${name}/index.tsx`;
 
   await writeContentToFile(filePath, fileContent);
 };

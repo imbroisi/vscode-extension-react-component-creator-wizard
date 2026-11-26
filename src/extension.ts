@@ -1,5 +1,5 @@
 import * as vscode from 'vscode';
-import createAllFiles from './components/main';
+import createAllFiles from './Components/main';
 import inputComponentName from './extensionFiles/inputComponentName';
 import { appData } from './data/appData';
 import getUserInputSelections from './extensionFiles/getUserInputSelections';

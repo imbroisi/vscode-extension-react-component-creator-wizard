@@ -15,8 +15,6 @@ export const createStorybookFile = async (uri: vscode.Uri, name: string, options
     name,
   });
   
-  const fileExtension = optionsSelected.language === 'TypeScript' ? 'tsx' : 'jsx';
-  const filePath = `${uri.fsPath}/${name}/${name}.stories.${fileExtension}`;
-
+  const filePath = `${uri.fsPath}/${name}/${name}.stories.tsx`;
   await writeContentToFile(filePath, fileContent);
 };
