@@ -13,8 +13,7 @@ export const createStylesFile = async (uri: vscode.Uri, name: string, optionsSel
 
   switch (optionsSelected.style) {
     case 'Styled Components':
-      const fileExtension = optionsSelected.language === 'TypeScript' ? 'ts' : 'js';
-      filePath = `${uri.fsPath}/${name}/${name}.styles.${fileExtension}`;
+      filePath = `${uri.fsPath}/${name}/${name}.styles.ts`;
       fileContent = replaceTags({
         optionsSelected,
         component: modelStyleStyledComponent,

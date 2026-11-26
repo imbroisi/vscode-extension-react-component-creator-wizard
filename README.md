@@ -18,28 +18,24 @@ someFolder [e.g. components]
 │
 │── MyComponent [Folder]
       │
-      │── index.{jsx | tsx}
+      │── index.tsx
       │
-      │── MyComponent.{jsx | tsx}
+      │── MyComponent.tsx
       │
-      │── MyComponent.styles.{js | ts | css | module.scss | sass}
+      │── MyComponent.styles.{ ts | css | module.scss | sass}
       │
-      │── MyComponent.stories.{jsx | tsx} [optional]
+      │── MyComponent.stories.tsx [optional]
       │
-      └── MyComponent.test.{jsx | tsx} [or inside a __tests__ folder] [optional]
+      └── MyComponent.test.tsx [or inside a __tests__ folder] [optional]
 ```
 
 ## Example of Content of a Component Created
-Suppose you name your component `LetsRock`, using `TypeScript` and `Tailwind`.
+Suppose you name your component `LetsRock` and use Tailwind. Components are always TypeScript.
 
 This will be the content of `LetsRock.tsx`:
 
 ```tsx
-export interface LetsRockProps {
-
-}
-
-export default function LetsRock(props: LetsRockProps) {
+export default function LetsRock() {
   return (
     <div className="flex items-center justify-center">
       <h1>Hello</h1>
@@ -63,9 +59,8 @@ These are the configurable values.
 
 |  Item                       | Default                            | Other Options         
 | --------------------------- | ---------------------------------  | ----------------------------- |
-| ` Language `                | Typescript                         | JavaScript                    |
 | ` Stylization `             | Styled Components                  | Tailwind, SCSS, Sass, CSS     |
-| ` Unit Tests File `         | Yes, inside *`__test__`* folder    | Yes but without folder, No    |                  
+| ` Unit Tests File `         | Yes, inside *`__tests__`* folder   | Yes but without folder, No    |                  
 | ` Storybook File `          | No                                 | Yes                           |                  
 | ` Component Declaration `   | Function                           | Arrow Function                |                  
 | ` Semicolon `*              | Yes                                | No                            |                  
@@ -77,12 +72,11 @@ You can customize the patterns used in the component's structure by modifying th
 1. Right-click on any folder in the Explorer view.
 2. Click on `Customize Default Settings...`.
 3. This will open the VS Code `Command Palette` at the top of the VS Code editor.
-4. Choose `TypeScript` or `JavaScript` as the component language.
-5. Next, choose the type of style you will use in the component.
-6. Note that there is an `Ask on component creation` option. By selecting it, you will not set any styling strategy as the default. Instead, you will only select the style type when creating a new component.
-7. After choosing one of the styling options, you will be asked about Unit Tests. Choose an option.
-8. And so on.
-9. At the end of the process, the new default values are set and will be used when creating new components.
+4. Choose the type of style you will use in the component.
+5. Note that there is an `Ask on component creation` option. By selecting it, you will not set any styling strategy as the default. Instead, you will only select the style type when creating a new component.
+6. After choosing one of the styling options, you will be asked about Unit Tests. Choose an option.
+7. And so on.
+8. At the end of the process, the new default values are set and will be used when creating new components.
 
 ## Installation
 1. Open Visual Studio Code.

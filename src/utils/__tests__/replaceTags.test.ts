@@ -5,12 +5,11 @@ describe('replaceTags', () => {
     const funcProps = {
       optionsSelected: {
         testing: 'inside',
-        language: 'TypeScript',
         withSemicolon: 'Yes',
-        function: 'Arrow function'
+        function: 'Arrow function',
       },
       component: 'Hello {{FUNCTION_TYPE}}',
-      name: 'World'
+      name: 'World',
     };
 
     const expectedOutput = 'Hello const World = () => {';
@@ -23,12 +22,11 @@ describe('replaceTags', () => {
     const funcProps = {
       optionsSelected: {
         testing: 'outside',
-        language: 'TypeScript',
         withSemicolon: 'Yes',
-        function: 'Arrow function'
+        function: 'Arrow function',
       },
       component: 'Hello {{FUNCTION_TYPE}}',
-      name: 'World'
+      name: 'World',
     };
 
     const expectedOutput = 'Hello const World = () => {';
@@ -37,19 +35,18 @@ describe('replaceTags', () => {
     expect(result).toBe(expectedOutput);
   });
 
-  it('should replace tags correctly when language is JavaScript', () => {
+  it('should keep TypeScript blocks', () => {
     const funcProps = {
       optionsSelected: {
         testing: 'inside',
-        language: 'JavaScript',
         withSemicolon: 'Yes',
-        function: 'Arrow function'
+        function: 'Function',
       },
-      component: 'Hello {{FUNCTION_TYPE}}',
-      name: 'World'
+      component: '{{TS}}import { StoryObj } from \'@storybook/react\';\n{{/TS}}import {{NAME}}',
+      name: 'World',
     };
 
-    const expectedOutput = 'Hello const World = () => {';
+    const expectedOutput = 'import { StoryObj } from \'@storybook/react\';\nimport World';
     const result = replaceTags(funcProps);
 
     expect(result).toBe(expectedOutput);
@@ -59,12 +56,11 @@ describe('replaceTags', () => {
     const funcProps = {
       optionsSelected: {
         testing: 'inside',
-        language: 'TypeScript',
         withSemicolon: 'No',
-        function: 'Arrow function'
+        function: 'Arrow function',
       },
       component: 'Hello {{FUNCTION_TYPE}}',
-      name: 'World'
+      name: 'World',
     };
 
     const expectedOutput = 'Hello const World = () => {';
@@ -77,12 +73,11 @@ describe('replaceTags', () => {
     const funcProps = {
       optionsSelected: {
         testing: 'inside',
-        language: 'TypeScript',
         withSemicolon: 'Yes',
-        function: 'Function'
+        function: 'Function',
       },
       component: 'Hello {{FUNCTION_TYPE}}',
-      name: 'World'
+      name: 'World',
     };
 
     const expectedOutput = 'Hello export default function World() {';

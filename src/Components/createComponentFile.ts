@@ -8,14 +8,6 @@ import modelComponentScss from '../models/model.component_scss';
 import modelComponentSass from '../models/model.component_sass';
 import { OptionsSelected } from '../extension';
 
-interface X {
-  'Styled Components': string;
-  Tailwind: string;
-  CSS: string;
-  SCSS: string;
-  'Sass (Indented Syntax)': string;
-}
-  
 export const createComponentFile = async (
   uri: vscode.Uri,
   name: string,

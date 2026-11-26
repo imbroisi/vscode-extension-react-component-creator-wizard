@@ -1,12 +1,10 @@
 export default
-'{{TS}}import { StoryObj } from \'@storybook/react\'{{SEMICOLON}}\n' +
-'{{/TS}}import {{NAME}}{{TS}}, { {{NAME}}Props }{{/TS}} from \'./{{NAME}}\'{{SEMICOLON}}\n' +
+'import { StoryObj } from \'@storybook/react\'{{SEMICOLON}}\n' +
+'import {{NAME}} from \'./{{NAME}}\'{{SEMICOLON}}\n' +
 '\n' +
-'const {{NAME}}Story = ({{PROPS}}) => {\n' +
+'const {{NAME}}Story = () => {\n' +
 '  return (\n' +
-'    <{{NAME}}\n' +
-'      {...props}\n' +
-'    />\n' +
+'    <{{NAME}} />\n' +
 '  ){{SEMICOLON}}\n' +
 '}\n' +
 '\n' +
@@ -34,7 +32,7 @@ export default
 '  },\n' +
 '}{{SEMICOLON}}\n' +
 '\n' +
-'export const Default{{TS}}: StoryObj<typeof {{NAME}}Story>{{/TS}} = {\n' +
+'export const Default: StoryObj<typeof {{NAME}}Story> = {\n' +
 '  name: \'v1.0.0\',\n' +
 '  args: {\n' +
 '    prop_1_name: 3,\n' +
